@@ -25,7 +25,7 @@ Other verified systems: [FieldSight Edge](https://github.com/HUSNAIN-MUNAWAR/fie
 
 ## Portfolio status
 
-As of 2026-11-24, all 26 public repositories are reconciled against the live account. Each has either executable evidence or an explicitly documented limitation; the repository READMEs and CI results are the source of truth.
+As of 2026-12-06, the 26-repository portfolio inventory has been rechecked against the live GitHub repository URLs; all 26 links responded successfully. Each project has either executable evidence or an explicitly documented limitation; the repository READMEs and CI results remain the source of truth.
 
 The portfolio deliberately labels synthetic fixtures, fallback providers, OS services, mock agents, relative monocular scale, and unavailable frontend/provider checks. No benchmark or live-model result is claimed unless it was actually run and preserved in the repository.
 
