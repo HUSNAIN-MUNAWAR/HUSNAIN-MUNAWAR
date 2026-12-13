@@ -15,7 +15,7 @@ I design AI systems that connect perception, reasoning, and operator workflows: 
 | [AgentForge Studio](https://github.com/HUSNAIN-MUNAWAR/agentforge-studio) | Tool-using agent graphs, policy controls, approval gates, persisted traces, and explicit provider boundaries. |
 | [CrossDoc AI](https://github.com/HUSNAIN-MUNAWAR/crossdoc-ai-document-intelligence) | Local OCR, multi-document reconciliation, provenance, conflict handling, and exportable evidence. |
 
-Other verified systems: [FieldSight Edge](https://github.com/HUSNAIN-MUNAWAR/fieldsight-edge), [MotionForge 3D](https://github.com/HUSNAIN-MUNAWAR/motionforge-3d), [Change Order Intelligence](https://github.com/HUSNAIN-MUNAWAR/change-order-intelligence-platform), and [FinCore Ledger](https://github.com/HUSNAIN-MUNAWAR/fincore-ledger).
+More portfolio links: [FieldSight Edge](https://github.com/HUSNAIN-MUNAWAR/fieldsight-edge), [MotionForge 3D](https://github.com/HUSNAIN-MUNAWAR/motionforge-3d), [Change Order Intelligence](https://github.com/HUSNAIN-MUNAWAR/change-order-intelligence-platform), and [FinCore Ledger](https://github.com/HUSNAIN-MUNAWAR/fincore-ledger).
 
 ## Engineering signature
 
@@ -25,9 +25,9 @@ Other verified systems: [FieldSight Edge](https://github.com/HUSNAIN-MUNAWAR/fie
 
 ## Portfolio status
 
-As of 2026-12-10, the 26-repository portfolio inventory has been rechecked against the live GitHub repository URLs; all 26 links responded successfully. All nine local SVG assets parse as XML. Each project has either executable evidence or an explicitly documented limitation; the repository READMEs and CI results remain the source of truth.
+As of 2026-12-14, a local link check found HTTP 200 for the 11 GitHub URLs and two badge image URLs present in this README; the email link is syntactically valid. All nine local SVG assets parse as XML. This profile does not independently certify the full portfolio: each repository's README, tests, artifacts, and CI remain the source of truth for that project's current evidence.
 
-The portfolio deliberately labels synthetic fixtures, fallback providers, OS services, mock agents, relative monocular scale, and unavailable frontend/provider checks. No benchmark or live-model result is claimed unless it was actually run and preserved in the repository.
+Where a project uses synthetic fixtures, fallback providers, OS services, mock agents, relative monocular scale, or unavailable frontend/provider checks, the linked project documentation should be read for the exact boundary. This profile does not claim a benchmark, live deployment, UI score, or live-model result.
 
 ## Visual system
 
