@@ -1,4 +1,6 @@
-<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="profile-panel-title profile-panel-desc">
+  <title id="profile-panel-title">Husnain Munawar profile</title>
+  <desc id="profile-panel-desc">A profile panel identifying Husnain Munawar as an AI and computer vision engineer focused on reliable production AI.</desc>
   <defs>
     <linearGradient id="idBg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0B1020"/>

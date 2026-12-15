@@ -1,4 +1,6 @@
-<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Husnain Munawar — AI engineer and computer vision engineer</title>
+  <desc id="hero-desc">Portfolio hero artwork describing Husnain Munawar’s focus on computer vision, agentic AI, and production systems.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0B1020"/>

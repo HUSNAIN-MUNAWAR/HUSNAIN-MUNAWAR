@@ -1,4 +1,6 @@
-<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="closing-banner-title closing-banner-desc">
+  <title id="closing-banner-title">Engineering portfolio closing banner</title>
+  <desc id="closing-banner-desc">A closing statement about building useful, measurable, and reliable AI systems from research through deployment.</desc>
   <defs>
     <linearGradient id="closeBg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0B1020"/>

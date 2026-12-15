@@ -1,4 +1,6 @@
-<svg width="1200" height="560" viewBox="0 0 1200 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="560" viewBox="0 0 1200 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="capability-matrix-title capability-matrix-desc">
+  <title id="capability-matrix-title">Capability matrix</title>
+  <desc id="capability-matrix-desc">A visual matrix of computer vision, agentic intelligence, backend systems, and production engineering capabilities.</desc>
   <defs>
     <linearGradient id="capBg" x1="0" y1="0" x2="1200" y2="560" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0B1020"/>

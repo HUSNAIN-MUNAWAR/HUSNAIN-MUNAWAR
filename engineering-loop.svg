@@ -1,4 +1,6 @@
-<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="engineering-loop-title engineering-loop-desc">
+  <title id="engineering-loop-title">Engineering loop</title>
+  <desc id="engineering-loop-desc">A five-stage engineering loop showing research, architecture, building, evaluation, and shipping with observation and improvement.</desc>
   <defs>
     <linearGradient id="track" x1="110" y1="125" x2="1090" y2="125" gradientUnits="userSpaceOnUse">
       <stop stop-color="#8B5CF6"/>

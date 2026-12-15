@@ -1,4 +1,6 @@
-<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="project-ecosystem-title project-ecosystem-desc">
+  <title id="project-ecosystem-title">Project ecosystem</title>
+  <desc id="project-ecosystem-desc">A visual map of AI projects across perception, intelligence, and operations, connecting models to real-world impact.</desc>
   <defs>
     <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0B1020"/>

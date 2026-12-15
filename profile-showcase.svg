@@ -1,4 +1,6 @@
-<svg width="1200" height="3372" viewBox="0 0 1200 3372" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="3372" viewBox="0 0 1200 3372" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="profile-showcase-title profile-showcase-desc">
+<title id="profile-showcase-title">Husnain Munawar engineering portfolio showcase</title>
+<desc id="profile-showcase-desc">A portfolio overview covering Husnain Munawar’s profile, AI project ecosystem, engineering principles, development loop, capability matrix, and technology stack.</desc>
 <defs>
 <linearGradient id="page_bg" x1="0" y1="0" x2="1200" y2="3372" gradientUnits="userSpaceOnUse"><stop stop-color="#070B16"/><stop offset="0.48" stop-color="#0B1222"/><stop offset="1" stop-color="#07151A"/></linearGradient>
 <linearGradient id="page_edge" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#8B5CF6" stop-opacity="0.35"/><stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.35"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0.35"/></linearGradient>

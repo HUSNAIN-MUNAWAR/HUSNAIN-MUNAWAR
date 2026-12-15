@@ -1,4 +1,6 @@
-<svg width="1200" height="410" viewBox="0 0 1200 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="410" viewBox="0 0 1200 410" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="engineering-signature-title engineering-signature-desc">
+  <title id="engineering-signature-title">Engineering signature</title>
+  <desc id="engineering-signature-desc">Three engineering principles: evidence before claims, product before demo, and reliability by design.</desc>
   <defs>
     <linearGradient id="sigBg" x1="0" y1="0" x2="1200" y2="410" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0B1020"/>
