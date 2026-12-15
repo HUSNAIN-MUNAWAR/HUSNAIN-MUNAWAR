@@ -25,7 +25,7 @@ More portfolio links: [FieldSight Edge](https://github.com/HUSNAIN-MUNAWAR/field
 
 ## Portfolio status
 
-As of 2026-12-14, a local link check found HTTP 200 for the 11 GitHub URLs and two badge image URLs present in this README; the email link is syntactically valid. All nine local SVG assets parse as XML. This profile does not independently certify the full portfolio: each repository's README, tests, artifacts, and CI remain the source of truth for that project's current evidence.
+As of 2026-12-16, a local link check found HTTP 200 for the 11 GitHub URLs and two badge image URLs present in this README; the email link is syntactically valid. All nine local SVG assets parse as XML. This profile does not independently certify the full portfolio: each repository's README, tests, artifacts, and CI remain the source of truth for that project's current evidence.
 
 Where a project uses synthetic fixtures, fallback providers, OS services, mock agents, relative monocular scale, or unavailable frontend/provider checks, the linked project documentation should be read for the exact boundary. This profile does not claim a benchmark, live deployment, UI score, or live-model result.
 
